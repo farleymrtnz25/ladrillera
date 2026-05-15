@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F.E.S. Construcción | Calidad en Arcilla y Mampostería</title>
+    <meta name="description" content="Líderes en materiales de construcción de arcilla. Ladrillos, bloques, tejas y piezas especiales de alta calidad.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">F.E.S. Construcción</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            <span>Carrito</span>
+            <span class="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <h1>Construyendo Calidad</h1>
+        <p>Especialistas en productos de arcilla y mampostería para proyectos que perduran en el tiempo.</p>
+        <a href="#catalogo" class="btn btn-primary">Ver Catálogo</a>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="section" id="catalogo">
+        <div class="section-title">
+            <h2>Nuestros Materiales</h2>
+            <p>Seleccionamos lo mejor en arcilla para tu construcción</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">Todos</button>
+            <button class="filter-btn" data-category="Ladrillos">Ladrillos</button>
+            <button class="filter-btn" data-category="Bloques">Bloques</button>
+            <button class="filter-btn" data-category="Tejas">Tejas</button>
+            <button class="filter-btn" data-category="Especiales">Especiales</button>
+        </div>
+
+        <div class="product-grid">
+            <!-- Products will be rendered here by JS -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="nosotros" style="background: #fff;">
+        <div class="section-title">
+            <h2>Sobre F.E.S.</h2>
+            <p>Tradición y excelencia en mampostería</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>En F.E.S. Construcción, nos enorgullecemos de ofrecer materiales que combinan la técnica artesanal con los estándares industriales más exigentes. Nuestra arcilla es tratada para garantizar resistencia, aislamiento térmico y una estética impecable en cada obra.</p>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <span class="close-cart">&times;</span>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be rendered here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="padding: 3rem 5%; background: var(--secondary); color: white; text-align: center;">
+        <p>&copy; 2026 F.E.S. Construcción. Todos los derechos reservados.</p>
+        <p style="margin-top: 1rem; opacity: 0.6; font-size: 0.8rem;">Expertos en Ladrillos, Bloques y Tejas de Barro.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+    <!-- Chatbot UI -->
+    <div id="chatbot-launcher" title="¿Necesitas asesoría?">
+        <svg viewBox="0 0 24 24"><path d="M20,2H4C2.9,2,2,2.9,2,4v18l4-4h14c1.1,0,2-0.9,2-2V4C22,2.9,21.1,2,20,2z M20,16H5.2L4,17.2V4h16V16z M7,9h10v2H7V9z M7,12h7v2H7V12z"/></svg>
+        <div class="badge">0</div>
+    </div>
+
+    <div id="chatbot-panel">
+        <div class="chatbot-header">
+            <h3>FES-AI 🏗️</h3>
+            <span class="close-chatbot">&times;</span>
+        </div>
+        <div class="chatbot-messages">
+            <!-- Messages -->
+            <div class="typing-indicator">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <form class="chatbot-input-area" id="chatbot-form">
+            <input type="text" id="chatbot-input" placeholder="Escribe un mensaje..." autocomplete="off">
+            <button type="submit" id="send-btn">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            </button>
+        </form>
+    </div>
+
+    <script type="module" src="js/gemini.service.js"></script>
+</body>
+</html>
